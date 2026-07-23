@@ -1,0 +1,23 @@
+{
+  "name": "firstproject",
+  "version": "1.0.0",
+  "description": "Welcome to your new CAP project.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "cds-serve",
+    "watch-project_student": "cds watch --open projectstudent/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3.0.2",
+    "cds-plugin-ui5": "^0.17.0"
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/project_student"
+  ]
+}
